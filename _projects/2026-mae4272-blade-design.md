@@ -12,4 +12,4 @@ We tested our turbine’s performance for a speed range of 2m/s-6m/s determined 
 
 My unique contributions included completing the structural analysis of our design under our initial desired testing conditions by applying blade element momentum theory. As well as writing and revising our experimental protocol to ensure we used our limited lab time effectively.
    
-<img src="images/powercurve.jpg" alt="Project photo">
+<img src="images/powercurve.jpg" alt="Project photo" width="500">
